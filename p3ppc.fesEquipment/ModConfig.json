@@ -1,0 +1,33 @@
+{
+  "ModId": "p3ppc.fesEquipment",
+  "ModName": "FES Equipment Effects",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Restores Persona 3 FES equipment behaviour: each copy of a weapon, armor or footwear rolls its own bonus effect from the original FES tables.",
+  "ModDll": "p3ppc.fesEquipment.dll",
+  "ModIcon": "",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "x64/p3ppc.fesEquipment.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "p3ppc.fesEquipment.ReleaseMetadata.json",
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "reloaded.sharedlib.hooks",
+    "reloaded.universal.fileemulationframework.bmd",
+    "crifs.v2.hook",
+    "reloaded.universal.fileemulationframework.pak"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ],
+  "ProjectUrl": "",
+  "CreatorUrl": "",
+  "IsSeparator": false
+}
