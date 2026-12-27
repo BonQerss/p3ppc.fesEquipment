@@ -15,6 +15,12 @@
   "HasExports": false,
   "IsLibrary": false,
   "ReleaseMetadataFileName": "p3ppc.fesEquipment.ReleaseMetadata.json",
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 744621
+    }
+  },
   "IsUniversalMod": false,
   "ModDependencies": [
     "Reloaded.Memory.SigScan.ReloadedII",
@@ -27,7 +33,7 @@
   "SupportedAppId": [
     "p3p.exe"
   ],
-  "ProjectUrl": "",
+  "ProjectUrl": "https://gamebanana.com/mods/744621",
   "CreatorUrl": "",
   "IsSeparator": false
 }
